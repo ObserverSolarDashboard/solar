@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:35:34Z",
+  "updated": "2026-11-29T19:35:34Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-11-29T12:00:00Z",
+      "headline": "Solar/Pole Shift Impact: Insects, Plants, Humans",
+      "summary": "Ben Davidson discusses how solar activity and a geomagnetic pole shift could affect insects, plants and human health. Upload date approximate (first seen Nov 29).",
+      "link": "https://www.youtube.com/watch?v=FEn1ymGXMF0",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-11-28T12:00:00Z",
       "headline": "New Sunspot, Pole Shift Radiation Numbers | S0 News Nov.28.2026",
       "summary": "Ben Davidson's daily solar update covers a newly rotating sunspot region and discusses radiation figures he ties to his pole-shift / magnetic-excursion thesis.",
@@ -133,14 +141,6 @@
       "headline": "Earth Vulnerability, Micronova Events, Ozone | S0 News Nov.26.2026",
       "summary": "Ben Davidson discusses a study comparing a recent geomagnetic storm with the May 2024 storm and argues it shows Earth's growing vulnerability. He also ties a new stellar-nebula study to his micronova theory.",
       "link": "https://www.youtube.com/watch?v=qX51I6YjKds",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-11-25T12:00:00Z",
-      "headline": "Solar Ozone Depletion Event, Mercury Arrival | S0 News Nov.25.2026",
-      "summary": "Ben Davidson reviews a paper on solar storms depleting ozone and covers BepiColombo's arrival at Mercury. He also highlights radio signals from flaring stars and a new Webb result.",
-      "link": "https://www.youtube.com/watch?v=BRSlpC9AoBk",
       "verified": "n/a"
     },
     {
