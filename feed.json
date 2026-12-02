@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:35:22Z",
+  "updated": "2026-12-02T07:35:39Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-01T15:50:00Z",
+      "headline": "Galactic Magnetic Reversal, Earth Pole Shift | S0 News Dec.1.2026",
+      "summary": "Ben Davidson's daily update discusses a hypothesis linking galactic magnetic reversals to Earth's pole shifts, citing recent paleointensity research. No Earth-directed solar event is claimed in the episode description.",
+      "link": "https://www.youtube.com/watch?v=hKvMaUkGczY",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-11-29T12:00:00Z",
       "headline": "Solar/Pole Shift Impact: Insects, Plants, Humans",
       "summary": "Ben Davidson discusses how solar activity and a geomagnetic pole shift could affect insects, plants and human health. Upload date approximate (first seen Nov 29).",
@@ -133,14 +141,6 @@
       "headline": "Comments on Voyager 1 losing data near one light-day",
       "summary": "Davidson remarks on reports that Voyager 1 stopped returning science data just as it neared one light-day from Earth, which NASA marked on Nov 18.",
       "link": "https://x.com/SunWeatherMan/status/2126529205932544132",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-11-26T12:00:00Z",
-      "headline": "Earth Vulnerability, Micronova Events, Ozone | S0 News Nov.26.2026",
-      "summary": "Ben Davidson discusses a study comparing a recent geomagnetic storm with the May 2024 storm and argues it shows Earth's growing vulnerability. He also ties a new stellar-nebula study to his micronova theory.",
-      "link": "https://www.youtube.com/watch?v=qX51I6YjKds",
       "verified": "n/a"
     },
     {
