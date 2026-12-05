@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:34:44Z",
+  "updated": "2026-12-05T07:35:15Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-04T13:00:00Z",
+      "headline": "Magnetic Pole Shift: Eyeing the Final Acceleration | S0 News Dec.4.2026",
+      "summary": "Ben Davidson's daily update claims Earth's magnetic pole shift is heading toward a final acceleration, citing a linked Zenodo dataset. This is his hypothesis, not a reported solar event.",
+      "link": "https://www.youtube.com/watch?v=c4qD-NHSBqk",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-12-03T13:00:00Z",
       "headline": "Sky Anomalies, Ocean Extinctions, Nova Remnant | S0 News Dec.3.2026",
       "summary": "Ben Davidson's daily update covers reported sky anomalies, ocean extinction research and a nova remnant. No Earth-directed solar event is claimed in the title or visible description.",
@@ -133,14 +141,6 @@
       "headline": "Galactic Magnetic Reversal, Earth Pole Shift | S0 News Dec.1.2026",
       "summary": "Ben Davidson's daily update discusses a hypothesis linking galactic magnetic reversals to Earth's pole shifts, citing recent paleointensity research. No Earth-directed solar event is claimed in the episode description.",
       "link": "https://www.youtube.com/watch?v=hKvMaUkGczY",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-11-30T13:00:00Z",
-      "headline": "Cosmic Radiation: Life, The Heart, Instant Effect | S0 News Nov.30.2026",
-      "summary": "Davidson discusses claimed effects of cosmic radiation on living things and heart health. No specific solar event is claimed.",
-      "link": "https://www.youtube.com/watch?v=IiQhQ3SlELg",
       "verified": "n/a"
     },
     {
