@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:35:01Z",
+  "updated": "2026-12-06T07:35:30Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-05T13:00:00Z",
+      "headline": "Earth Glitched Again, Mars Pole Shift, Solar Brain Impact | S0 News Dec.5.2026",
+      "summary": "Ben Davidson's daily update links research on geomagnetic effects on human psychology and on changes in Mars' magnetic field. No Earth-directed solar event is claimed in the title or description.",
+      "link": "https://www.youtube.com/watch?v=gqRJa_xLNyU",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-12-04T13:00:00Z",
       "headline": "Magnetic Pole Shift: Eyeing the Final Acceleration | S0 News Dec.4.2026",
       "summary": "Ben Davidson's daily update claims Earth's magnetic pole shift is heading toward a final acceleration, citing a linked Zenodo dataset. This is his hypothesis, not a reported solar event.",
@@ -133,14 +141,6 @@
       "headline": "Sun Triggers Mega-Quakes | S0 News Dec.2.2026",
       "summary": "Davidson argues that solar activity can trigger large earthquakes, citing research he links on Zenodo. This is a hypothesis, not a reported solar event.",
       "link": "https://www.youtube.com/watch?v=xNtpSTOhovo",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-12-01T15:50:00Z",
-      "headline": "Galactic Magnetic Reversal, Earth Pole Shift | S0 News Dec.1.2026",
-      "summary": "Ben Davidson's daily update discusses a hypothesis linking galactic magnetic reversals to Earth's pole shifts, citing recent paleointensity research. No Earth-directed solar event is claimed in the episode description.",
-      "link": "https://www.youtube.com/watch?v=hKvMaUkGczY",
       "verified": "n/a"
     },
     {
