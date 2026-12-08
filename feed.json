@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:35:24Z",
+  "updated": "2026-12-08T13:40:14Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-08T13:00:00Z",
+      "headline": "Earth Vulnerability Grows, More \"First\" Events | S0 News Dec.8.2026",
+      "summary": "Ben Davidson's daily video argues Earth is becoming more vulnerable and points to several 'first-ever' observations. The linked material includes a cosmic-ray Forbush-decrease paper and a paper reporting a first observation of electric waves; no new Earth-directed event is claimed in the description.",
+      "link": "https://www.youtube.com/watch?v=iBmCiEZahR8",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-12-07T13:00:00Z",
       "headline": "Auroras Off the Charts, Ocean Collapse Worse Than Model | S0 News Dec.7.2026",
       "summary": "Ben Davidson's daily update headlines aurora activity and claims ocean decline is outpacing models. NOAA-based reports show quiet geomagnetic conditions (Kp 1–3, no storm) for Dec 6–7, so the aurora headline is not a current storm call.",
@@ -133,14 +141,6 @@
       "headline": "Earth Glitched Again, Mars Pole Shift, Solar Brain Impact | S0 News Dec.5.2026",
       "summary": "Ben Davidson's daily update links research on geomagnetic effects on human psychology and on changes in Mars' magnetic field. No Earth-directed solar event is claimed in the title or description.",
       "link": "https://www.youtube.com/watch?v=gqRJa_xLNyU",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-12-04T13:00:00Z",
-      "headline": "Magnetic Pole Shift: Eyeing the Final Acceleration | S0 News Dec.4.2026",
-      "summary": "Ben Davidson's daily update claims Earth's magnetic pole shift is heading toward a final acceleration, citing a linked Zenodo dataset. This is his hypothesis, not a reported solar event.",
-      "link": "https://www.youtube.com/watch?v=c4qD-NHSBqk",
       "verified": "n/a"
     },
     {
