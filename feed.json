@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:35:28Z",
+  "updated": "2026-12-09T13:35:34Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-09T12:00:00Z",
+      "headline": "Neptune/Uranus Pole Shift, Galactic Magnetic Reversal | S0 News Dec.9.2026",
+      "summary": "Ben Davidson's daily video claims magnetic pole shifts are under way at Neptune and Uranus and ties them to a proposed galactic magnetic reversal. The visible description makes no Earth-directed CME or impact call.",
+      "link": "https://www.youtube.com/watch?v=lQ7w23Y6zU0",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-12-08T13:00:00Z",
       "headline": "Earth Vulnerability Grows, More \"First\" Events | S0 News Dec.8.2026",
       "summary": "Ben Davidson's daily video argues Earth is becoming more vulnerable and points to several 'first-ever' observations. The linked material includes a cosmic-ray Forbush-decrease paper and a paper reporting a first observation of electric waves; no new Earth-directed event is claimed in the description.",
@@ -133,14 +141,6 @@
       "headline": "Neptune Changing, Electric Atmosphere | S0 News Dec.6.2026",
       "summary": "Ben Davidson's daily update reports on changes observed at Neptune and on atmospheric electricity research. No Earth-directed solar event is claimed in the title.",
       "link": "https://www.youtube.com/watch?v=7Em5qyZ1kWo",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-12-05T13:00:00Z",
-      "headline": "Earth Glitched Again, Mars Pole Shift, Solar Brain Impact | S0 News Dec.5.2026",
-      "summary": "Ben Davidson's daily update links research on geomagnetic effects on human psychology and on changes in Mars' magnetic field. No Earth-directed solar event is claimed in the title or description.",
-      "link": "https://www.youtube.com/watch?v=gqRJa_xLNyU",
       "verified": "n/a"
     },
     {
