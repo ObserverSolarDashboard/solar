@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:40:20Z",
+  "updated": "2026-12-13T13:35:38Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-12T12:00:00Z",
+      "headline": "Solar Flare, Magnetic Anomaly | S0 News Dec.12.2026",
+      "summary": "Ben Davidson's daily Space Weather News update covers a solar flare and a magnetic anomaly. NOAA-reported activity that day peaked at a C9.7 flare from AR4590, with no Earth-directed CME confirmed.",
+      "link": "https://www.youtube.com/watch?v=lZOtNtF907M",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-12-11T12:00:00Z",
       "headline": "Official Global Magnetic Update | S0 News Dec.11.2026",
       "summary": "Ben Davidson presents what he calls an official global magnetic update, pointing viewers to NOAA's 2026 World Magnetic Model state-of-the-field report. He frames the geomagnetic field's changes as support for his magnetic-excursion thesis.",
@@ -136,11 +144,11 @@
       "verified": "n/a"
     },
     {
-      "source": "sunweatherman",
-      "date": "2026-12-08T13:00:00Z",
-      "headline": "Earth Vulnerability Grows, More \"First\" Events | S0 News Dec.8.2026",
-      "summary": "Ben Davidson's daily video argues Earth is becoming more vulnerable and points to several 'first-ever' observations. The linked material includes a cosmic-ray Forbush-decrease paper and a paper reporting a first observation of electric waves; no new Earth-directed event is claimed in the description.",
-      "link": "https://www.youtube.com/watch?v=iBmCiEZahR8",
+      "source": "ethicalskeptic",
+      "date": "2026-12-05T20:50:01Z",
+      "headline": "El Niño is a symptom, not the cause",
+      "summary": "The Ethical Skeptic argues that treating El Niño as the driver of current heat and quake activity is a 'common-cause fallacy'. He claims both are symptoms of a deeper cause that ECDO Theory addresses.",
+      "link": "https://x.com/EthicalSkeptic/status/2129317393092456698",
       "verified": "n/a"
     },
     {
