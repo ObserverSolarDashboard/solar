@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:35:19Z",
+  "updated": "2026-12-18T13:35:01Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -141,6 +141,14 @@
       "headline": "A Tiny Bit Worse Than We Thought | S0 News Dec.14.2026",
       "summary": "Ben Davidson's daily solar and Earth-change briefing; the title suggests he reports that some development he has been tracking looks slightly worse than earlier estimates. No specific solar event claim was identifiable from the listing.",
       "link": "https://www.youtube.com/watch?v=fFiRfVRSF2Y",
+      "verified": "n/a"
+    },
+    {
+      "source": "ethicalskeptic",
+      "date": "2026-12-06T17:07:05Z",
+      "headline": "If the Shoe Fits...",
+      "summary": "Substack post published Dec 6 with the subtitle \"Love the new performance footwear line\"; the post body was not readable, so its argument is not summarized here.",
+      "link": "https://theethicalskeptic.substack.com/p/if-the-shoe-fits",
       "verified": "n/a"
     },
     {
