@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:39:58Z",
+  "updated": "2026-12-21T13:40:28Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-21T13:00:00Z",
+      "headline": "Solar Control of Drought, Length of a Day | S0 News Dec.21.2026",
+      "summary": "Ben Davidson's daily S0 News episode argues that solar activity influences drought patterns and discusses changes in Earth's length of day. Watcher commentary; no specific solar event is claimed.",
+      "link": "https://www.youtube.com/watch?v=B0hxhmR9Sok",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-12-20T13:00:00Z",
       "headline": "Earth Core Changes Magnetically, Disaster Evidence | S0 News Dec.20.2026",
       "summary": "Ben Davidson discusses a preprint he says shows magnetic changes tied to Earth's core nutation and a Nature paper linking volcanism to the Younger Dryas. No new flare or CME impact claims were listed for the episode.",
@@ -133,14 +141,6 @@
       "headline": "Pole Shift Probability, Magnetic Biology | S0 News Dec.19.2026",
       "summary": "Ben Davidson discusses research on the probability of a magnetic pole shift and how magnetic fields affect biology. He also reports on a Holocene temperature maximum study and a near-record ozone hole.",
       "link": "https://old.bitchute.com/video/3oXpAdHYdk0/",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-12-18T13:00:00Z",
-      "headline": "Where Were The Magnetic Poles?",
-      "summary": "Ben Davidson looks at evidence for where Earth's magnetic poles sat in the past. He presents it as part of his ongoing pole-shift series.",
-      "link": "https://old.bitchute.com/video/MITLYfNQ7yE/",
       "verified": "n/a"
     },
     {
