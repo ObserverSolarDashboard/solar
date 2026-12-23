@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:35:30Z",
+  "updated": "2026-12-23T19:40:25Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-23T15:20:00Z",
+      "headline": "Gamma Ray Magnetic Crochet, Coronal Hole Impact | S0 News Dec.23.2026",
+      "summary": "Ben Davidson covers a study claiming a gamma-ray burst produced a measurable 'magnetic crochet' in Earth's field, and reports the coronal hole solar wind he flagged yesterday is now arriving. That fits NOAA's earlier 3-day forecast of a possible minor G1 period around Dec 24.",
+      "link": "https://www.youtube.com/watch?v=Y0e6WgE2lGQ",
+      "verified": "confirmed"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-12-22T13:20:00Z",
       "headline": "Solar Coronal Hole Impact Coming, Galactic Fields | S0 News Dec.22.2026",
       "summary": "Ben Davidson reports that solar wind from an Earth-facing coronal hole is on its way, alongside a segment on galactic fields. NOAA's 3-day forecast lines up, showing a possible G1 (Kp 5) period early Dec 24.",
@@ -133,14 +141,6 @@
       "headline": "Earth Core Changes Magnetically, Disaster Evidence | S0 News Dec.20.2026",
       "summary": "Ben Davidson discusses a preprint he says shows magnetic changes tied to Earth's core nutation and a Nature paper linking volcanism to the Younger Dryas. No new flare or CME impact claims were listed for the episode.",
       "link": "https://old.bitchute.com/video/a7FW4PDuA10/",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-12-20T01:00:00Z",
-      "headline": "SOHO \"Unidentified Object\" Fly-By - Explained",
-      "summary": "A short video in which Ben Davidson explains an object seen passing through SOHO coronagraph imagery that drew online attention. It is presented as an explainer rather than a solar-event warning.",
-      "link": "https://old.bitchute.com/video/a1_-2-jO_No/",
       "verified": "n/a"
     },
     {
