@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:40:43Z",
+  "updated": "2026-12-30T01:35:56Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2026-12-29T12:00:00Z",
+      "headline": "Ocean Shutdown, Solar Wind Amplifying | S0 News Dec.29.2026",
+      "summary": "Davidson's daily episode highlights a new paper on an AMOC (Atlantic circulation) tipping slide and a study of magnetic-field effects on mung beans, and says solar wind is amplifying. NOAA reports low solar activity and a mostly quiet geomagnetic field for the period.",
+      "link": "https://www.youtube.com/watch?v=JZsY7HVTN5Q",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2026-12-28T12:00:00Z",
       "headline": "S0 News Dec.28.2026: Magnetic Pole Shift Tilts the Earth",
       "summary": "Davidson's daily update argues that a magnetic pole shift can tilt the Earth, alongside his regular space-weather roundup. The day's NOAA-reported activity was quiet, with only low C-class flares and no Earth-directed CMEs.",
@@ -133,14 +141,6 @@
       "headline": "The Sun is Waking Up, Electric Biology World Record | S0 News Dec.26.2026",
       "summary": "Davidson's Boxing Day episode claims solar activity is picking up again and covers what he describes as a world record in electric-biology research. NOAA's latest forecast notes active regions rotating onto the Sun's east limb but no specific event is claimed.",
       "link": "https://www.youtube.com/watch?v=KzmTnY5xnmE",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-12-25T12:42:00Z",
-      "headline": "Sun Triggering Electroquakes, Human Magnetic Sense | S0 News Dec.25.2026",
-      "summary": "Ben Davidson's Christmas Day episode argues that solar activity can trigger earthquakes via electrical coupling and discusses research on a human magnetic sense. It is a commentary piece rather than a report of a specific new solar event.",
-      "link": "https://www.youtube.com/watch?v=pK4cm9qPV7U",
       "verified": "n/a"
     },
     {
