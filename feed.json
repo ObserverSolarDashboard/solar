@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:40:44Z",
+  "updated": "2027-01-02T13:40:40Z",
   "sources": [
     {
       "id": "sunweatherman",
@@ -113,6 +113,14 @@
   "items": [
     {
       "source": "sunweatherman",
+      "date": "2027-01-02T13:16:00Z",
+      "headline": "Sky Falling Faster, 2nd Layer Drop, Solar Plasma | S0 News Jan.2.2027",
+      "summary": "Ben Davidson's daily update covers his 'SkyFall' upper-atmosphere thesis, claiming a second atmospheric layer drop, alongside solar plasma conditions. No specific CME impact call was given in the published description.",
+      "link": "https://www.youtube.com/watch?v=ze_oxUHdCDs",
+      "verified": "n/a"
+    },
+    {
+      "source": "sunweatherman",
       "date": "2027-01-01T12:00:00Z",
       "headline": "Best of 2026: Solar/Magnetic Health Impact",
       "summary": "Ben Davidson's New Year's Day compilation revisits his 2026 segments on how solar and geomagnetic activity may affect human health. It is a recap rather than a new event report.",
@@ -133,14 +141,6 @@
       "headline": "LATEST Pole Shift Tsunami Models | S0 News Dec.30.2026",
       "summary": "Davidson's Dec. 30 episode presents what he describes as the latest tsunami models for a pole-shift scenario. No specific solar event is claimed; NOAA currently reports only minor (G1) storm watches from a coronal hole stream.",
       "link": "https://www.youtube.com/watch?v=8kFGdr5aAys",
-      "verified": "n/a"
-    },
-    {
-      "source": "sunweatherman",
-      "date": "2026-12-29T22:56:00Z",
-      "headline": "SCIENCE FRAUD BOMBSHELL",
-      "summary": "Ben Davidson posted a video under this title alleging scientific fraud; the post itself gives no further detail and it is not a space-weather alert.",
-      "link": "https://www.youtube.com/watch?v=7DO41FuPCZQ",
       "verified": "n/a"
     },
     {
